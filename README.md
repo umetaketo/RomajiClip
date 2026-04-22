@@ -1,4 +1,4 @@
-# RomajiClip v1.4.1
+# RomajiClip v1.4.2
 
 ローマ字打ち間違いを日本語に一発変換するWindowsユーティリティです。
 
